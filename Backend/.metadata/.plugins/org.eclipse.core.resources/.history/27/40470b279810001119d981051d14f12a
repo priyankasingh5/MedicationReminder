@@ -1,0 +1,23 @@
+
+
+package com.mypack;  
+import org.springframework.context.ApplicationContext;  
+import org.springframework.context.support.ClassPathXmlApplicationContext;  
+      
+public class ReceiveClient
+{  
+	public static void main(String[] args)
+	{  
+    	ApplicationContext context = new ClassPathXmlApplicationContext("applicationContext.xml");  
+    	MessageReceiver r=(MessageReceiver)context.getBean("ms");
+    	
+    	r.receiveMessage();
+    }  
+}  
+
+
+
+
+
+
+

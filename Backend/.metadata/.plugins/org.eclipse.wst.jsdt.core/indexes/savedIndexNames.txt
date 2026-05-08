@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Users\DELL\Desktop\React\MyminiProject\Backend\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+736766491.index
+3074130351.index
+2063681507.index
+2136592006.index
+3382267928.index
+843734462.index
